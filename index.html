@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravity Meter Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Gravity Meter</h1>
+            <p>Soil Moisture Status</p>
+        </header>
+
+        <main>
+            <div class="gravity-meter-container">
+                <div class="meter-track">
+                    <div id="gravity-icon" class="icon">
+                        💧
+                    </div>
+                </div>
+                <div class="meter-labels">
+                    <span>100%</span>
+                    <span>50%</span>
+                    <span>0%</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="water-btn" class="glow-on-hover">RESTORE GRAVITY (WATER)</button>
+            </div>
+            
+            <div id="status-message" class="status">System Ready</div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
